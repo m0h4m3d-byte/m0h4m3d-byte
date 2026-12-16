@@ -11,7 +11,11 @@
 <img width="1166" height="169" alt="bomberman-dark" src="https://github.com/user-attachments/assets/4771e64c-b60f-4e86-99d1-f392222a7b87" />
 # Mohamed Gaber👋
 
-Aspiring Software Developer | CS50x Student | Web Development Learner
+Python Developer: Web and Data
+
+Python developer for web apps and data: I build with Flask and JavaScript, clean and analyse data in pandas, and work on machine-learning competitions scored on live leaderboards.
+
+Projects so far: five on GitHub, two of them live web apps, plus Kaggle competition work on Kaggriculture.
 
 🇪🇬 Alexandria, Egypt
 

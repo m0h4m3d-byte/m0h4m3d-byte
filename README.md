@@ -15,7 +15,7 @@ Python Developer: Web and Data
 
 Python developer for web apps and data: I build with Flask and JavaScript, clean and analyse data in pandas, and work on machine-learning competitions scored on live leaderboards.
 
-Projects so far: five on GitHub, two of them live web apps, plus Kaggle competition work on Kaggriculture.
+Projects so far: five on GitHub, two of them live web apps, plus Kaggle competitions.
 
 🇪🇬 Alexandria, Egypt
 

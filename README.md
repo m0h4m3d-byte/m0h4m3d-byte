@@ -27,7 +27,6 @@ Projects so far: five on GitHub, two of them live web apps, plus Kaggle competit
 
 📧 [dev3mohamed@gmail.com](mailto:dev3mohamed@gmail.com)
 
-Currently building my Computer Science foundation through Harvard CS50x while developing practical skills in Python, Web Development, Git, and GitHub.
 
 Interested in Software Development, Cybersecurity, AI, and solving real-world problems through technology.
 #CS50 #KAGGLE #SKILLBUILD

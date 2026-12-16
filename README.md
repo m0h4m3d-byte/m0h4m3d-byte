@@ -19,7 +19,7 @@ Python developer for web apps and data: I build with Flask and JavaScript, clean
 
 🌐 Portfolio: https://m0h4m3d-byte.github.io/
 
-💼 LinkedIn: https://www.linkedin.com/in/muhammad-g-shaheen/
+💼 LinkedIn: (https://www.linkedin.com/in/mohamedgaberabdelaziz/)
 
 🚀 Kaggle: M0h4m3d-Byte
 

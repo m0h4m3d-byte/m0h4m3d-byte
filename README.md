@@ -17,9 +17,9 @@ Python developer for web apps and data: I build with Flask and JavaScript, clean
 
 🇪🇬 Alexandria, Egypt
 
-🌐 Portfolio: https://m0h4m3d-byte.github.io/
+🌐 Portfolio: [M0h4m3d-Byte](https://m0h4m3d-byte.github.io/)
 
-💼 LinkedIn: https://www.linkedin.com/in/mohamedgaberabdelaziz
+💼 LinkedIn: [M0h4m3d-Byte](https://www.linkedin.com/in/mohamedgaberabdelaziz)
 
 🚀 Kaggle: [M0h4m3d-Byte](https://www.kaggle.com/dev3mohamed)
 

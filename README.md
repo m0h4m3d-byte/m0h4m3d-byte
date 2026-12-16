@@ -21,7 +21,7 @@ Python developer for web apps and data: I build with Flask and JavaScript, clean
 
 💼 LinkedIn: https://www.linkedin.com/in/mohamedgaberabdelaziz
 
-🚀 Kaggle: M0h4m3d-Byte
+🚀 Kaggle: [M0h4m3d-Byte](https://www.kaggle.com/dev3mohamed)
 
 📧 [dev3mohamed@gmail.com](mailto:dev3mohamed@gmail.com)
 
